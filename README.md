@@ -1,44 +1,52 @@
-# Alade YESSOUFOU
+# Alade Yessoufou
 
-Software engineer building developer tools and programming languages. I work mostly in
-Node.js, and I'm currently learning Go.
+Full-Stack TypeScript Engineer with product experience and platform depth.
 
-## Projects
+I build and operate TypeScript products end to end, from polished React interfaces and
+backend APIs to testing, deployment automation, and production reliability.
 
-- **[shipnode](https://github.com/devalade/shipnode)**: A CLI to deploy Node.js apps to a
-  single VPS with zero-downtime releases, PM2, and Caddy. No Docker, no Kubernetes. The
-  interesting part is the fluent config builder and Capistrano-style release symlinks with
-  instant rollback, plus built-in SSH hardening and Cloudflare Tunnel support.
+I have over three years of paid experience shipping production web applications. I currently
+lead distributed frontend and backend engineering work, collaborate directly with clients,
+and stay hands-on with architecture, code review, delivery, and mentoring.
 
-- **[AlgoLang](https://github.com/devalade/algo)**: An educational programming language with
-  intuitive French syntax that compiles to JavaScript. A from-scratch lexer to parser to codegen
-  pipeline, with a pedagogical mode that annotates the generated JS so learners can see how
-  their code maps to JavaScript.
+Based in Cotonou, Benin (GMT+1). Available for a remote permanent role or long-term contract
+with full European and partial US-East overlap. I can work through B2B contracting or an EOR.
 
-- **[crudify](https://github.com/devalade/crudify)**: A Laravel package that scaffolds full CRUD
-  from a single command. It generates models, migrations, policies, Livewire v4 / Volt pages,
-  factories, and seeders, with relationships, soft deletes, file uploads, and searchable fields.
+## Strongest proof
 
-- **[adam](https://github.com/ZeL4bs/adam)**: A filesystem-first framework for durable AI agents
-  that runs as a long-lived Node process on a self-hosted VPS. An agent is authored as a directory
-  of instructions, tools, skills, and schedules, then built and deployed (often via shipnode).
+- **[shipnode](https://github.com/devalade/shipnode)** is a TypeScript deployment CLI for
+  Node.js products. It supports health-gated blue-green releases, automatic rollback,
+  multi-app workspaces, PM2, Caddy, backups, SSH hardening, and fleet deployments. It has
+  35 stars and 7 forks.
 
-- **[reflection](https://github.com/devalade/reflection-class)**: A zero-dependency TypeScript
-  library for runtime introspection of JavaScript classes and objects, inspired by PHP's
-  Reflection. Discover properties and methods with descriptors, invoke members dynamically, and
-  optionally read decorator metadata, aimed at plugin systems, serializers, and lightweight DI.
+- **[Freestack](https://freestack.devalade.me/en)** is one bilingual product platform,
+  not a folder of demos: 35 independently deployed TanStack Start tools, 8 shared packages,
+  shared authentication, French and English delivery, and 47 colocated test files.
 
-- **[better-primitives](https://github.com/devalade/better-primitives)**: Effect-shaped async
-  primitives for TypeScript built on Promise, AbortSignal, and better-result, with no Effect
-  runtime. It models a lazy Task with an explicit typed-failure channel, plus typed streams,
-  resources, scopes, and structured concurrency.
+- **[AlgoLang](https://github.com/devalade/algo)** is an executable educational programming
+  language with French syntax. I built its lexer, parser, AST, JavaScript code generator,
+  diagnostics, browser playground, guided lessons, and CLI binaries.
 
-## Contributions
+- **[codemap](https://github.com/devalade/codemap)** is a local context engine for AI coding
+  agents, backed by a Turso/libSQL knowledge graph and exposed through MCP tools.
 
-- **[trivule](https://github.com/jsbenin/trivule)**: A TypeScript library for form validation in
-  plain HTML or JavaScript, with real-time, declarative rules. Part of the JSBenin community.
+- **[turso-vs-sqlite](https://github.com/devalade/turso-vs-sqlite)** is a reproducible
+  benchmark comparing Turso, better-sqlite3, and node:sqlite across micro, concurrent, and
+  production-shaped workloads.
+
+## Working stack
+
+TypeScript, JavaScript, React, Next.js, Node.js, REST APIs, GraphQL, Cloudflare Workers,
+testing, CI/CD, Linux, Docker, Git, and Turborepo.
+
+## Writing
+
+- [Diagnosing a flash of unstyled content in TanStack Start production](https://devalade.me/blog/diagnosing-a-flash-of-unstyled-content-in-tanstack-start-production/)
+- [Beginner guide: deploy a Node.js app with Shipnode](https://devalade.me/blog/beginner-guide-how-to-deploy-a-nodejs-app-with-shipnode/)
+- [Durable Objects 101: sequential state on the edge](https://devalade.me/blog/durable-objects-101/)
 
 ## Contact
 
-- Email: github@devalade.me
-- Site: https://devalade.me
+- Portfolio and résumé: https://devalade.me
+- LinkedIn: https://linkedin.com/in/devalade
+- Email: me@devalade.me
