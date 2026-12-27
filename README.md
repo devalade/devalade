@@ -5,6 +5,14 @@ Node.js, and I'm currently learning Go.
 
 ## Projects
 
+- **[Zepay](https://zepay.zecreator.com)**: When a payment provider stops responding,
+  Zepay routes checkout to the next available provider. Sellers can share payment pages
+  or accept subscriptions through one API built with Effect on Cloudflare Workers.
+
+- **[Flash STT](https://flashstt.zecreator.com)**: An open-source voice assistant built
+  in Rust. On Mac, it opens apps, clicks controls, and types what you dictate. It asks
+  before sending, paying, or deleting. On Windows, it supports dictation and app launching.
+
 - **[uptime-monitor](https://github.com/devalade/uptime-monitor)**: An edge-native uptime
   monitor built with Remix 3 on Cloudflare Workers. HTTP, TCP, DNS and heartbeat checks swept
   by a per-minute cron, with multi-region re-checks from Durable Objects before an outage is
