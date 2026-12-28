@@ -9,9 +9,9 @@ Node.js, and I'm currently learning Go.
   Zepay routes checkout to the next available provider. Sellers can share payment pages
   or accept subscriptions through one API built with Effect on Cloudflare Workers.
 
-- **[Flash STT](https://flashstt.zecreator.com)**: An open-source voice assistant built
-  in Rust. On Mac, it opens apps, clicks controls, and types what you dictate. It asks
-  before sending, paying, or deleting. On Windows, it supports dictation and app launching.
+- **[ZeDriver](https://zedriver.zecreator.com)**: Dictate text on Mac and Windows.
+  On Mac, you can also open apps and click buttons by voice. ZeDriver asks before
+  it sends, pays, publishes, or deletes anything.
 
 - **[uptime-monitor](https://github.com/devalade/uptime-monitor)**: An edge-native uptime
   monitor built with Remix 3 on Cloudflare Workers. HTTP, TCP, DNS and heartbeat checks swept
